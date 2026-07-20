@@ -45,14 +45,6 @@ model BlogPost {
   author   User   @relation(fields: [authorId], references: [id])
 }
 
-model User {
-  id    String     @id @default(cuid())
-  name  String?
-  email String?    @unique
-
-  blogPosts BlogPost[]
-}
-
 model ContactMessage {
   id        String   @id @default(uuid())
   name      String
