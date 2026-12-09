@@ -32,3 +32,9 @@
 
 ## D-009 — Content integrity
 **تصمیم:** هیچ پروژه، آمار، testimonial یا ادعای تجاری ساختگی منتشر نشود.
+
+## D-010 — Phase 01 workspace implementation
+The public app is placed in `apps/website` under the required npm workspace. The official React Router generator supplied the version-matched Framework Mode SSR configuration. Admin and API work remain deferred.
+
+## D-011 — Phase 01 typography and imagery
+No licensed local Estedad/Inter font files or verified portfolio images were present. System font fallbacks are used. Architecture imagery is visibly identified as illustrative/demo content and is not represented as work by VIRABANA. Demo projects and journal content are noindex.

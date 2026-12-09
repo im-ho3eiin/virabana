@@ -1,0 +1,42 @@
+{
+  "name": "virabana",
+  "version": "1.0.0",
+  "description": "VIRABANA Phase 01 public frontend",
+  "main": null,
+  "directories": null,
+  "scripts": {
+    "test": "npm run test --workspace @virabana/website",
+    "dev": "npm run dev --workspace @virabana/website",
+    "build": "npm run build --workspace @virabana/website",
+    "typecheck": "npm run typecheck --workspace @virabana/website",
+    "lint": "npm run lint --workspace @virabana/website",
+    "test:e2e": "npm run test:e2e --workspace @virabana/website",
+    "test:all": "npm run test --workspace @virabana/website && npm run test:e2e --workspace @virabana/website"
+  },
+  "repository": null,
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "bugs": null,
+  "homepage": null,
+  "private": true,
+  "workspaces": [
+    "apps/website"
+  ],
+  "devDependencies": {
+    "@axe-core/playwright": "4.11.1",
+    "@eslint/js": "9.39.2",
+    "@playwright/test": "1.58.2",
+    "@rolldown/binding-win32-x64-msvc": "1.4.0",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.2",
+    "@testing-library/user-event": "14.6.1",
+    "eslint": "9.39.2",
+    "jsdom": "29.1.1",
+    "lightningcss-win32-x64-msvc": "1.33.0",
+    "prettier": "3.8.1",
+    "typescript-eslint": "8.75.0",
+    "vitest": "5.1.2"
+  }
+}

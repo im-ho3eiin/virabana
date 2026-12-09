@@ -1,0 +1,9 @@
+node_modules/
+.cache/
+apps/website/build/
+apps/website/.react-router/
+apps/website/playwright-report/
+apps/website/test-results/
+.env
+.env.*
+!.env.example

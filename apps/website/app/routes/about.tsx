@@ -1,0 +1,13 @@
+import { ArrowUpLeft } from "lucide-react";
+import { Link } from "react-router";
+import { Container, CTASection, PageIntro, SectionHeading } from "../components/ui";
+
+const principles = [
+  { number: "01", title: "وضوح پیش از اجرا", text: "خواسته‌ها، محدوده و تصمیم‌های کلیدی باید پیش از شروع کار تا جای ممکن روشن باشند." },
+  { number: "02", title: "توجه به زمینه", text: "راه‌حل مناسب از شناخت فضا، نحوه استفاده و محدودیت‌های واقعی هر پروژه شکل می‌گیرد." },
+  { number: "03", title: "دقت در جزئیات", text: "هماهنگی میان نیت طراحی و امکان اجرا، در جزئیات و ارتباط روشن میان تصمیم‌ها معنا پیدا می‌کند." },
+];
+
+export default function About() {
+  return <><PageIntro eyebrow="درباره ویرا‌بنا / 01" title={<>ساختن، با فهم درست<br />از آنچه اهمیت دارد.</>} text="ویرا‌بنا استودیویی در حوزه بازسازی و اجرای پروژه‌های ساختمانی در تهران است. این معرفی بر رویکرد کاری تمرکز دارد و شامل سابقه، آمار یا ادعای تأییدنشده نیست." crumbs={[{ label: "خانه", to: "/" }, { label: "درباره ما" }]} /><section className="about-lead"><Container className="about-lead-grid"><div className="about-photo"><img src="/images/architectural-reference-2.jpg" alt="تصویر مرجع از فضای داخلی روشن و متریال طبیعی، نه پروژه ویرا‌بنا" width="1100" height="1200" loading="lazy" /><span className="image-label">تصویر مرجع معماری</span></div><div className="about-lead-copy"><span className="eyebrow">یک روش کار / نه وعده‌ای کلی</span><h2>فضا را بشناسیم.<br /><em>بعد تصمیم بگیریم.</em></h2><p>بازسازی، مجموعه‌ای از انتخاب‌های به‌هم‌پیوسته است. تغییر در یک بخش می‌تواند بر نور، رفت‌وآمد، انتخاب مصالح و ترتیب اجرا اثر بگذارد. به همین دلیل گفت‌وگو درباره نیاز و شرایط موجود، پیش‌نیاز تعریف دامنه کار است.</p><p>هر پروژه شرایط خودش را دارد؛ بنابراین جزئیات همکاری، توان اجرا و برنامه زمانی باید بر پایه بررسی واقعی همان پروژه تعیین شوند.</p><Link className="text-link" to="/process">مسیر پیشنهادی همکاری <ArrowUpLeft size={16} /></Link></div></Container></section><section className="principles-section"><Container><SectionHeading eyebrow="اصول کاری" title="پایه تصمیم‌های ما." text="اصولی برای گفت‌وگو، تعریف محدوده و ارتباط میان طراحی و اجرا." /><div className="principles-grid">{principles.map((item) => <article className="principle-card" key={item.number}><span className="large-index" dir="ltr">{item.number}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}</div></Container></section><section className="manifesto-section"><Container><span className="eyebrow">VIRABANA / استودیو معماری</span><p>Build with clarity.<br /><span>Execute with precision.</span></p><span className="manifesto-fa">طراحی دقیق، اجرای اصولی.</span></Container></section><CTASection /></>;
+}

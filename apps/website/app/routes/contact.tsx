@@ -1,0 +1,9 @@
+import { ArrowUpLeft, Mail, MapPin, Phone } from "lucide-react";
+import { Link } from "react-router";
+import { Container, PageIntro } from "../components/ui";
+import { ContactForm } from "../components/forms";
+import { siteConfig } from "../config/site";
+
+export default function Contact() {
+  return <><PageIntro eyebrow="تماس با ویرا‌بنا / 05" title="گفت‌وگو را آغاز کنیم." text="برای مطرح کردن نیاز پروژه، پرسش خود را در فرم بنویسید. اطلاعات تماس عمومی تا زمان تأیید در این نسخه منتشر نشده‌اند." crumbs={[{ label: "خانه", to: "/" }, { label: "تماس" }]} /><section className="contact-page"><Container className="contact-grid"><aside className="contact-aside"><span className="eyebrow">اطلاعات ارتباط</span><h2>راه‌های ارتباطی تأییدشده</h2><p>هیچ شماره، نشانی یا ایمیل تأییدشده‌ای برای انتشار در دسترس نیست.</p><div className="contact-detail-list"><div><Phone size={17} /><span>تلفن</span><b>{siteConfig.contact.phone ?? "اعلام نشده"}</b></div><div><Mail size={17} /><span>ایمیل</span><b>{siteConfig.contact.email ?? "اعلام نشده"}</b></div><div><MapPin size={17} /><span>محدوده خدمت</span><b>{siteConfig.serviceArea}</b></div></div><div className="contact-demo-note"><span className="demo-banner-mark">i</span><p>نسخه نمایشی؛ فرم محلی است و پیام واقعی ارسال نمی‌کند.</p></div></aside><div className="contact-form-panel"><span className="eyebrow">ارسال پیام نمایشی</span><h2>موضوع خود را شرح دهید.</h2><ContactForm /></div></Container></section><section className="contact-next"><Container><span className="eyebrow">گام بعدی</span><p>برای ثبت اطلاعات پایه درخواست پروژه، از <Link to="/estimate">فرم مشاوره</Link> استفاده کنید.</p><Link className="text-link" to="/estimate">درخواست مشاوره پروژه <ArrowUpLeft size={16} /></Link></Container></section></>;
+}
